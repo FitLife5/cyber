@@ -5,3 +5,7 @@ qdrant_storage/
 .venv/
 server/.venv/
 **/qdrant_storage/
+
+.venv/
+server/.venv/
+**/qdrant_storage/
